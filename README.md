@@ -1,10 +1,13 @@
-- 👋 Hi, I’m @Adarsh-Srivastava-S
-- 👀 I’m interested in full Stack Web Development
-- 🌱 I’m currently learning angular
-- 💞️ I’m looking to collaborate on full stack web devlopment project
-- 📫 How to reach me adarshsri800@gmail.com
+👋 Hi, I'm **Adarsh Srivastava** (@Adarsh-Srivastava-S)
 
-<!---
-Adarsh-Srivastava-S/Adarsh-Srivastava-S is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+💻 Full Stack Developer passionate about building scalable web applications and backend systems.
+
+🛠️ **Tech Stack:** PHP, Laravel, Angular, JavaScript, MySQL, Redis, REST APIs, Electron.
+
+🌱 Currently exploring advanced Angular, system design, and DevOps.
+
+🚀 Interested in building scalable applications, solving real-world problems, and contributing to open-source projects.
+
+🤝 Open to collaborating on interesting Full Stack and Backend Development projects.
+
+📫 Reach me at: [adarshsri800@gmail.com](mailto:adarshsri800@gmail.com)
